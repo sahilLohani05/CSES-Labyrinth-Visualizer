@@ -1,15 +1,26 @@
-build/
-out/
-cmake-build-*/
-.vscode/
-.idea/
+# Executables
 *.exe
-*.dll
+
+# Object files
 *.o
 *.obj
-*.a
-*.lib
+
+# Debug files
 *.pdb
-*.ilk
-.DS_Store
-Thumbs.db
+
+# DLLs
+*.dll
+
+# Build directories
+build/
+cmake-build-debug/
+cmake-build-release/
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# Temporary files
+*.log
